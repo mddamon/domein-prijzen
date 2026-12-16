@@ -82036,7 +82036,7 @@
           "fy": 0.1,
           "rn": null,
           "u": "https://www.yourhosting.nl/domeinnaam-registreren/extensies/",
-          "incl_vat": null
+          "incl_vat": false
         },
         {
           "r": "Yourhosting",
@@ -82129,18 +82129,18 @@
         {
           "r": "GoDaddy",
           "e": ".nl",
-          "fy": null,
-          "rn": null,
-          "u": "https://www.godaddy.com/nl",
-          "incl_vat": true
+          "fy": 4.99,
+          "rn": 7.99,
+          "u": "https://www.godaddy.com/nl/domeinen/goedkope-domeinnamen",
+          "incl_vat": null
         },
         {
           "r": "GoDaddy",
           "e": ".com",
           "fy": null,
-          "rn": null,
-          "u": "https://www.godaddy.com/nl",
-          "incl_vat": true
+          "rn": 21.99,
+          "u": "https://www.godaddy.com/nl/domeinen/goedkope-domeinnamen",
+          "incl_vat": null
         },
         {
           "r": "GoDaddy",
