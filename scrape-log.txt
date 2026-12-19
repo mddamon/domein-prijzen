@@ -1,4 +1,4 @@
-=== Run 2026-12-18 ===
+=== Run 2026-12-19 ===
 Playwright: enabled
 LLM fallback: enabled
 
@@ -38,14 +38,12 @@ LLM fallback: enabled
   LLM extracted 5/6 prices
 
 [Yourhosting]
-    screenshot_form error: Page.goto: Timeout 25000ms exceeded.
-Call log:
-  - navigating to "https://www.yourhosting.nl/domeinnaam-registreren/domein-kopen/", waiting until "domcontentloaded"
-
-  Yourhosting: screenshot failed
+    debug saved: yourhosting-landing.{png,html,meta.json}
+    screenshot_form: filled 'input[placeholder*='omein' i]'
+    debug saved: yourhosting-results.{png,html,meta.json}
+    vision: 0/6 prices for Yourhosting
   primary found 0/6 prices, trying LLM fallback...
-  fetch error https://www.yourhosting.nl/domeinnaam-registreren/extensies/: HTTPSConnectionPool(host='www.yourhosting.nl', port=443): Max retries exceeded with url: /domeinnaam-registreren/extensies/ (Caused by NewConnectionError("HTTPSConnection(host='www.yourhosting.nl', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable"))
-  ! Yourhosting: 0 prices extracted — parser may need updating
+  LLM extracted 1/6 prices
 
 [Hostnet]
   primary found 0/6 prices, trying LLM fallback...
@@ -88,4 +86,4 @@ Call log:
   primary found 2/6 prices, trying LLM fallback...
   LLM extracted 0/6 prices
 
-=== Done. 21/48 cells filled. History: 213 run(s). ===
+=== Done. 22/48 cells filled. History: 214 run(s). ===
