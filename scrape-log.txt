@@ -1,4 +1,4 @@
-=== Run 2026-12-23 ===
+=== Run 2026-12-24 ===
 Playwright: enabled
 LLM fallback: enabled
 
@@ -25,13 +25,17 @@ LLM fallback: enabled
   Strato .be: fy=None rn=None
   Strato .org: fy=None rn=None
   primary found 1/6 prices, trying LLM fallback...
-  LLM extracted 5/6 prices
+  LLM error: 'NoneType' object has no attribute 'get'
 
 [Vimexx]
-  HTTP 404 for https://www.vimexx.nl/domeinnaam/domeinnaam-extensies
-  primary found 0/6 prices, trying LLM fallback...
-  HTTP 404 for https://www.vimexx.nl/domeinnaam/domeinnaam-extensies
-  ! Vimexx: 0 prices extracted — parser may need updating
+  Vimexx .nl: fy=0.48 rn=0.48 (raw 0.48)
+  Vimexx .com: fy=None rn=None (raw 0.48)
+  Vimexx .eu: fy=None rn=None (raw 0.48)
+  Vimexx .be: fy=None rn=None (raw 0.48)
+  Vimexx .org: fy=None rn=None (raw None)
+  Vimexx .ai: fy=None rn=None (raw 0.48)
+  primary found 1/6 prices, trying LLM fallback...
+  LLM extracted 5/6 prices
 
 [Yourhosting]
     debug saved: yourhosting-landing.{png,html,meta.json}
@@ -82,4 +86,4 @@ Call log:
   primary found 2/6 prices, trying LLM fallback...
   LLM extracted 0/6 prices
 
-=== Done. 21/48 cells filled. History: 218 run(s). ===
+=== Done. 22/48 cells filled. History: 219 run(s). ===
