@@ -1,4 +1,4 @@
-=== Run 2026-12-24 ===
+=== Run 2026-12-25 ===
 Playwright: enabled
 LLM fallback: enabled
 
@@ -25,7 +25,7 @@ LLM fallback: enabled
   Strato .be: fy=None rn=None
   Strato .org: fy=None rn=None
   primary found 1/6 prices, trying LLM fallback...
-  LLM error: 'NoneType' object has no attribute 'get'
+  LLM extracted 5/6 prices
 
 [Vimexx]
   Vimexx .nl: fy=0.48 rn=0.48 (raw 0.48)
@@ -86,4 +86,4 @@ Call log:
   primary found 2/6 prices, trying LLM fallback...
   LLM extracted 0/6 prices
 
-=== Done. 22/48 cells filled. History: 219 run(s). ===
+=== Done. 26/48 cells filled. History: 220 run(s). ===
